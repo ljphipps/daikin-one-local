@@ -1,0 +1,21 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to Daikin ONE",
+        "description": "Enter the thermostat's local IP address and API port. The integration only reads thermostat data.",
+        "data": {
+          "host": "Thermostat IP address or hostname",
+          "port": "API port"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Unable to connect. Check the address, port, and network firewall.",
+      "unsupported": "This device did not identify itself as a supported Daikin ONE Local API v1 thermostat."
+    },
+    "abort": {
+      "already_configured": "This thermostat is already configured."
+    }
+  }
+}
